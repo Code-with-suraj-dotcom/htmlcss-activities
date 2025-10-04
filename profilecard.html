@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <style>
+        body{
+            background-color: lightgray;
+        }
+        .card{
+            margin: auto;
+            width: 500px;
+            background-color: white;
+            border-radius: 16px;
+            box-shadow: 5px grey;
+            display: flex;
+        }
+        img{
+            width: 150px;
+            height: 150px; 
+            object-fit: cover;
+            border-radius: 50%;
+        }
+        h2{
+            font-size: 1.5rem;
+            font-weight: bold;
+
+        }
+        .info{
+            padding: 30px;
+            font-weight: lighter;
+        }
+        a{
+            text-decoration: none;
+            background-color: blue;
+            color: white;
+            border-radius: 6px;
+            padding: 10px;
+            margin: 5px;
+
+        }
+        a:hover{
+            background-color: darkblue;
+            opacity: 60%;
+        }
+
+        @media (max-width: 640px){
+            .card{
+                flex-direction: column;
+                width: 70vw;
+                justify-content: center;
+                align-items: center;
+                
+                
+            }
+            .into{
+               display:flex;
+               flex-direction: column;
+               align-items: center;
+               justify-content: center;
+               
+            }
+            .info{
+               display:flex;
+               flex-direction: column;
+               align-items: center;
+               justify-content: center;
+               text-align: center;
+            }
+            img{
+            width: 100px;
+            height:100px;
+            }
+            a{
+                width: 90%;
+                margin: auto;
+                display: block;
+                margin: 5px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+  <div class="card">
+    <div class="into">
+    <img src="https://uxwing.com/wp-content/themes/uxwing/download/peoples-avatars/user-profile-icon.png" alt="profile.png">
+    <h2>SurajLakhyani</h2>
+    </div>
+    <div class="info">
+    <p>Web Designer & JavaScript Enrhusiast. Loves clean, creative layouts and good coffee!!</p>
+    <a href="#" > Contact</a>
+    <a href="#" >Portfolio</a>
+    </div>
+</div>
+</body>
+</html>

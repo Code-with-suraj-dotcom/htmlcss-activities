@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moon Orbit</title>
+  <style>
+    body {
+      background-image: url("galaxy2.png");
+      background-size: cover;
+      background-position: center;
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .galaxy {
+      position: relative;
+      height: 500px;
+      width: 500px;
+    }
+
+   .earth {
+  border: 2px solid green;
+  background-color: royalblue;
+  height: 180px;   /* bigger earth */
+  width: 180px;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+
+    .rotatar {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 450px;   /* increased orbit radius */
+  height: 450px;
+  margin-left: -225px;
+  margin-top: -225px;
+  animation: orbit 6s linear infinite;
+}
+
+
+    @keyframes orbit {
+      0%   { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .moon {
+  border: 2px solid white;
+  background-color: silver;
+  height: 80px;   /* bigger moon */
+  width: 80px;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+  </style>
+</head>
+<body>
+  <div class="galaxy">
+    <div class="earth"></div>
+    <div class="rotatar">
+      <div class="moon"></div>
+    </div>
+  </div>
+</body>
+</html>
